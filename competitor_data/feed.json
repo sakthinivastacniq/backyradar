@@ -1,7 +1,7 @@
 {
-  "last_attempt": "2026-12-08T01:01:54.383859+00:00",
+  "last_attempt": "2026-12-08T22:52:58.395331+00:00",
   "last_success": null,
-  "successful_sources": 43,
+  "successful_sources": 45,
   "total_sources": 51,
   "items": [
     {
@@ -29,13 +29,47 @@
       "caution": "A change was detected since the previous scan. Open the page to confirm the change; no factual profile or ranking has been updated."
     },
     {
+      "company": "VelocityEHS / Humantech",
+      "title": "VelocityEHS Launches New Lockout/Tagout Software to Strengthen Hazardous Energy Control During Equipment Servicing and Maintenance - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQam5LNjJJMTdmc1FhX01ZUWEyUXJsajh4ejZ1S0lpVE01V2JGUkxIX0FUYXhzMG9mdWd6RHB0RTgtSE90WS1xSm1uajNIM0ptVUVyb3AyMlZWQkNiSGVmVGJhQ0piLWV6UUlJWnFQc2o1d0hWdVE3Y25mQ3JybVpLNnEzU3dsazNubjI0Wng4d2wwcU5CTm16OWstQTk2UUsxMEFSUXphVkkwdXVhMVM5c1lrcTRjUnBtOEU0UU1FNFh4XzN6VVotbTRwY3hON0RnYUUzc1VseUV6SlEtaDJlMzMtM3Ayc1VyLTVCU3VfMXY1U3M2MTA2WXlZRHFOWUJRMFJxZDVndUZjTWJzUDh3N2J2ZWpZQTMtTjZWYnJNRU9XRS1DdlVIMURQb9IBsAJBVV95cUxQeXhrNEFVVGFwd2JQaGpaeVpaYm1OSG0tbkRPanNrSjhCandZRkJCdjlhRXFQVTFqUkF5RlhjNVRNbVU0Q2ZYMlllTWhfWjZHLW5PcVp0QzNlV0lnYkF0SDZJTUlXTFhBTmZPQ2MyODYzTlZoc1ExTmpkdHZxeDdhMEJ2ODdOS2RWS0piXzlDQzFzaHExNzViQmRJU09JVHBlcml0U1AxUXRZUGV1dWNiaWNfTWFaTmU5MDVURkw0UDFOLTFGVm5RUUhVOUNXR29tYTRBVUVTM1otdjVZMzFwM1hLbDVYRHdRcWlyT1B6b3NvVGxuTFJYc2IxcERhY1lEY2ZvanRWMnFjS2d5QWNRWlRVTm9xdVNqenhDWmZoZVRod1FUQmE0QzAzZ19OcHI3?oc=5",
+      "date": "2026-12-08",
+      "factor": "Technology",
+      "reviewed": false,
+      "source": "The Manila Times",
+      "caution": "Discovery candidate: open source and verify identity, date and claims before use."
+    },
+    {
+      "company": "Soter / SoterCoach",
+      "title": "Official page content changed: Featured",
+      "url": "https://www.soter.com/blog",
+      "date": "2026-12-08",
+      "date_type": "Observed change, not publication date",
+      "factor": "Management",
+      "reviewed": false,
+      "source": "Official website change monitor",
+      "change_digest": "cae9c072617e596db5be0019db69455be145e2f9acee4d1d131d3508bdd791cc",
+      "caution": "A change was detected since the previous scan. Open the page to confirm the change; no factual profile or ranking has been updated."
+    },
+    {
+      "company": "MotionMiners",
+      "title": "Official page content changed: Interview: Wie Shopfloor-Daten humanoide Roboter im Maschinenbau trainieren",
+      "url": "https://www.motionminers.com/news",
+      "date": "2026-12-08",
+      "date_type": "Observed change, not publication date",
+      "factor": "Technology",
+      "reviewed": false,
+      "source": "Official website change monitor",
+      "change_digest": "2f31def603ab18f86ccd4609afb4a7fd578db933702fec43cc75b04f6702a2cb",
+      "caution": "A change was detected since the previous scan. Open the page to confirm the change; no factual profile or ranking has been updated."
+    },
+    {
       "company": "German Bionic",
-      "title": "The Human Side of Robotics: German Bionic Takes Personalized Human Augmentation to the Next Level at CES 2027 - The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFZTQ1JIc0hiYlNLWUhKbTJsN1hmak5ORHVoRHJxX08zV00yN2dRYlcyU0VJZUcweDVmbC13YjNnaTBOSnZRRHA5YWlFS2M2U21iYVo5TDNZRjJGMEFLSUc4cmFwdzBCRmlsZ2hOcnBlRXJkUm5HeTdnbE1ubWo3S3hUMEgwN1hadlVMSUszU2dUck16R3VkV0wySEcyZ2NEdktuYW9aSXhZdk82VXZYMjdjdWYzRUE?oc=5",
+      "title": "The Human Side of Robotics: German Bionic Takes Personalized Human Augmentation to the Next Level at CES 2027 - EIN Presswire",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS0lEd211R1NYOXZfWW90TklBcXpzU19XaHc4cVdHVDJxdnNzZ204QlJud211SFp0bVhEN0ktN2gtVWxPc1Rjb2VmRUpycjZjcUZWbUltQXhGaWJYZlVlOVBQSWxtMklBS29QTEdWZ1NySFpIbk85UFBkQkt2MmRtLTI3LVU4X2I5QzNXU0I1MGE1YXlnNUFtTVVHZDhzZGMyYnBJeDVhNnd5Rm1lUGZpaGc3ZTRTWkdGeWUxR0dwd2U1bkpRVlFzUlBtcUh0UDFMRkRzZXM2NHJLNW5jcWlNYUZ2MEZrMnIzbVBR?oc=5",
       "date": "2026-12-07",
       "factor": "Market update",
       "reviewed": false,
-      "source": "The National Law Review",
+      "source": "EIN Presswire",
       "caution": "Discovery candidate: open source and verify identity, date and claims before use."
     },
     {
@@ -3210,12 +3244,12 @@
     },
     {
       "company": "German Bionic",
-      "title": "AI to Wear: German Bionic Presents the Exia robotic Exoskeleton at CES 2026 - Palm Beach Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZXdoNDJRS3NBNnRsWFFVeEc0QUZrNnJHUTFCLS00MzhJUXl1ZURudDc2Y1RmMWxybmM2ajEycVJ1ZkVlQWt4U1NnNGtsbzdmQk9NeW5weEdvc2JBN1dmZnNGS1dQSXFlcTZxN2dfcG94TVFWbWZsZDlSY0hKd2VFOUFYZGlsTjdIeGhNajNyVUFyTWdHSFk0emZvSzFZSmtnTHdaMzJSY3VpUE5zRDE4T1pPT0ZnRFhDTTdzVExvX3J5d0MtX3h5eVA5SnNnM0J4RGc?oc=5",
-      "date": "2026-01-02",
+      "title": "AI to Wear: German Bionic Presents the Exia robotic Exoskeleton at CES 2026 - Wooster Daily Record",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmpOY3VqRHdsc01mdkxPQkZpVTRjSVVfMGdIQk9mRG9RZFZSNWZFSWdjRlFibVlZa2JyS2dBV3ZQMU1rTUhzUHRDTDNwMUNCcmFlclBTYW54eU5sdzc1THVpSzgwNUVaOGRIdGNhRm1aYW1hY0xLVF9aT1dzQlo2WVdKdUg4R1lfcnZuNzdpS3g4YVc5eFpkTm00Qzdwd1g2TFlrQ215Vk9KdzROZ3BhNU54NWI1MDVEdlV1azVtRW5NcjZ5bjZHdWR6RE5IQWM?oc=5",
+      "date": "2026-01-03",
       "factor": "Technology",
       "reviewed": false,
-      "source": "Palm Beach Daily News",
+      "source": "Wooster Daily Record",
       "caution": "Discovery candidate: open source and verify identity, date and claims before use."
     },
     {
@@ -3509,14 +3543,14 @@
       "company": "VelocityEHS / Humantech",
       "url": "https://news.google.com/rss/search?q=%22VelocityEHS%22+when%3A1y&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "kind": "news"
     },
     {
       "company": "dorsaVi / ViSafe",
       "url": "https://news.google.com/rss/search?q=%22dorsaVi%22+when%3A1y&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "error": "HTTPError",
+      "status": "ok",
+      "count": 14,
       "kind": "news"
     },
     {
@@ -3543,15 +3577,15 @@
     {
       "company": "MotionMiners",
       "url": "https://news.google.com/rss/search?q=%22MotionMiners%22+when%3A1y&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "error": "HTTPError",
+      "status": "ok",
+      "count": 1,
       "kind": "news"
     },
     {
       "company": "German Bionic",
       "url": "https://news.google.com/rss/search?q=%22German+Bionic%22+when%3A1y&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "kind": "news"
     },
     {
@@ -3599,7 +3633,7 @@
       "status": "ok",
       "digest": "dffd8161c7285298d1e238b7554c00001272d6b5a7febb1f2d424525b8225e63",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3609,7 +3643,7 @@
       "status": "ok",
       "digest": "56ba29cfa1f18c81d1204cbf72193cde6f690d94d052141148b6fdefa07f4804",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3617,9 +3651,9 @@
       "kind": "official",
       "url": "https://www.soter.com/blog",
       "status": "ok",
-      "digest": "13d8272cd9bd5bb6985c84610e5426e7e9e21e7acf9d6d63c93205f822a955d5",
+      "digest": "cae9c072617e596db5be0019db69455be145e2f9acee4d1d131d3508bdd791cc",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 1
     },
     {
@@ -3629,7 +3663,7 @@
       "status": "ok",
       "digest": "b88ec373ac5aebd81bbd4ec45c12bc642d46052a2ab8ed72b76b49eb1db3cc26",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3639,7 +3673,7 @@
       "status": "ok",
       "digest": "5ac154d8743e5e778a328ba18fcfd8fae19e309adba74f1d7e122277cec9bb38",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3649,7 +3683,7 @@
       "status": "ok",
       "digest": "89faab724532c6f7444efce2910ba972785337d488e6c4c63a56eadb64ab8e3d",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3659,7 +3693,7 @@
       "status": "ok",
       "digest": "02b0a146c775316bdd3199498a5e50211204804e496f51966cd7f3c585bbeeab",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3669,7 +3703,7 @@
       "status": "ok",
       "digest": "83e414fe5fd47e4b9c58f77f598b14d7e1cfa64ae35a1aff22440ed480583cc6",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3679,7 +3713,7 @@
       "status": "ok",
       "digest": "4bb97c32c6afeada3efb88d8d897bf1c6e17ba3ed827c134de62f2912114cf3b",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3689,7 +3723,7 @@
       "status": "ok",
       "digest": "be5f00bf602d08718bfb0d99cd1ff76df88840a511f7a763f64cea5ec48c7923",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3699,7 +3733,7 @@
       "status": "ok",
       "digest": "8a45b3af04cb618ddcc26ae49941c0fa7285a61a7e433654c2e7d3fde40751eb",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3709,7 +3743,7 @@
       "status": "ok",
       "digest": "4fba285ecfb82c3cec5718edbb2cc5f41ade61a0ea0eed55855a5bec94083cf3",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3719,7 +3753,7 @@
       "status": "ok",
       "digest": "015ea710b99ff1618dc2f7b1f5e61ac7784bc385de708d9cd5d909d9ae74ff33",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3729,8 +3763,8 @@
       "status": "ok",
       "digest": "c82f334829635502f42642d2f619d2d7c1937e189ba6d4e2dacadeacdb997521",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
-      "count": 1
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
+      "count": 0
     },
     {
       "company": "dorsaVi / ViSafe",
@@ -3763,7 +3797,7 @@
       "status": "ok",
       "digest": "abaf34638a9c3bb5e2768fc05270c334a6c3f5b94e06c1344f603cf5322be0ce",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3773,7 +3807,7 @@
       "status": "ok",
       "digest": "c7d5f4ce4a9f35c084519e5d5238f8121689296e9890d5c9b7d223fac1d2bccf",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3783,7 +3817,7 @@
       "status": "ok",
       "digest": "51543ee519e77856b8a50cc633fc1736bd4153d3dd45ac8fa55a9444441eef81",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3793,7 +3827,7 @@
       "status": "ok",
       "digest": "6675ed56d3677d42b4f8ad69a281f537682fefe89db11201c9d1a54481d84f2a",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3803,7 +3837,7 @@
       "status": "ok",
       "digest": "e3a67f3869eb37febe149145ca5b33762658840ff7d16ba2a7d90ec6619b93bb",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3813,7 +3847,7 @@
       "status": "ok",
       "digest": "10737056a042e0dbfde863526f7eda5d0fb1c6f77f2eb08c71e9cd9c64b17455",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3823,7 +3857,7 @@
       "status": "ok",
       "digest": "e9e78159caea5b3044ee57fc1001f7c709bc388fb898967a6bf8b4f8ce58a093",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3833,7 +3867,7 @@
       "status": "ok",
       "digest": "e7b73a121baa212284d6f1c1bd46ce4e2a239d485a61ddb811a341e0913550e9",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3843,7 +3877,7 @@
       "status": "ok",
       "digest": "61cbc11b357f24d504cc5d531bd858a78e43a9e93b1e9e5157db47e1e6d98348",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3851,10 +3885,10 @@
       "kind": "official",
       "url": "https://www.motionminers.com/news",
       "status": "ok",
-      "digest": "b8536b26e7bfea550f3953b68875380ce48251ebf924266759415e0b0b1529ed",
+      "digest": "2f31def603ab18f86ccd4609afb4a7fd578db933702fec43cc75b04f6702a2cb",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
-      "count": 0
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
+      "count": 1
     },
     {
       "company": "MotionMiners",
@@ -3863,7 +3897,7 @@
       "status": "ok",
       "digest": "886144423d904520da2ba062d41eca88335ed21e24f313a02458dfa5e3c5be24",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3873,7 +3907,7 @@
       "status": "ok",
       "digest": "c372ec4b91fb83fcb503505cbd69193404499c8aad2b27c61303fc54cbf4ced1",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3883,7 +3917,7 @@
       "status": "ok",
       "digest": "b96ee9dba36cc4672f81a0bd5556963c0181dd1281d47b3039b0528542feedf9",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3893,7 +3927,7 @@
       "status": "ok",
       "digest": "d45beca35593864d33d0d45f4ac3ec5de8a7e7f2e168d2be4c3b5100c49cbbd8",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3903,7 +3937,7 @@
       "status": "ok",
       "digest": "fc0af98e935529c020d05250ecf51af16fd33b8253558070983099d850f0d91d",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3913,7 +3947,7 @@
       "status": "ok",
       "digest": "9b57f3f80c6f34eae41ca06f3be6c9dd5f160b1494f436e0fb7414fa040c4319",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     },
     {
@@ -3923,7 +3957,7 @@
       "status": "ok",
       "digest": "d87a17459ae1f9c73f6b9c87b3581c038accb3f7294ffad4211a8072aea94bc0",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-08T01:01:54.383859+00:00",
+      "checked_at": "2026-12-08T22:52:58.395331+00:00",
       "count": 0
     }
   ]

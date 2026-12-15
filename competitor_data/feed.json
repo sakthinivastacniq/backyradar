@@ -1,9 +1,21 @@
 {
-  "last_attempt": "2026-12-14T03:00:32.121354+00:00",
+  "last_attempt": "2026-12-15T09:15:28.336530+00:00",
   "last_success": null,
   "successful_sources": 45,
   "total_sources": 51,
   "items": [
+    {
+      "company": "Soter / SoterCoach",
+      "title": "Official page content changed: SoterCoach: wearable coaching that turns ergonomic hazards into closed controls",
+      "url": "https://www.soter.com/sotercoach",
+      "date": "2026-12-15",
+      "date_type": "Observed change, not publication date",
+      "factor": "Technology",
+      "reviewed": false,
+      "source": "Official website change monitor",
+      "change_digest": "03f4ed8d2f7523e42acded73d1240768c0556f863b80d8b45bb00150228f1107",
+      "caution": "A change was detected since the previous scan. Open the page to confirm the change; no factual profile or ranking has been updated."
+    },
     {
       "company": "TuMeke",
       "title": "Official page content changed: Case Studies",
@@ -168,12 +180,12 @@
     },
     {
       "company": "German Bionic",
-      "title": "The Human Side of Robotics: German Bionic Takes Personalized Human Augmentation to the Next Level at CES 2027 - Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOV3M5TnlpQlpSN0lHVUVWa0JyRGk0SS1TNFpaUC1hUHVlZVZOb0tXb0U5SS1fWlBjcXJ4SHlDaW4tVjNHYU8zZ1p5ZkhraTBwaVRvM0ZCeml0TXdSSE5QTXY4RDRBdlktTXc2cFJhQzlfaDB4X2lkVFMwS21YdkRVRFZha01zVmYwc0RLNndvSlFkVS02NnluTWhQTnk5TGZ1Y2pON0xQb3VSVkVUcFVNOW9IcUhjLXFOX3NRYWE3R1ZjNEs0WGRFc01LcDZENTBvSW1rX3RUWXZmX0xpSEx5SVk4d2x5SGFOd1RIUmNPNA?oc=5",
+      "title": "The Human Side of Robotics: German Bionic Takes Personalized Human Augmentation to the Next Level at CES 2027 - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZXdRYmxBSm1rZ3pzbXlIenkyY0ZuTGlqY0xramNUTUVlWGV4RWxSMVpYMHFYSmhUdTQ4Q0ZRUzBOZ1QwTnVPUmhnRXE0VVM3VHFGYlpkQ3IzLUx0QUJkRjE0UnBsMGZ2am1PRDcwNXlreHlMY2F6cmhNS3pEVnRqTHdudlg1dEx3UWdXRUtIRlRJdXhjSHY5UUhtT0UxVXJsdFYzbmtRU1RWVzdVaWJsa2hjY0c5NDVGN1EtYk5ObmNHRE5pNUZhaGVGdmM2bkJMMWN2dERJRkozb0JGa0lVZTdoalN1WGtQSFhLOHVvcEJmVTlmMkxr?oc=5",
       "date": "2026-12-07",
       "factor": "Market update",
       "reviewed": false,
-      "source": "Detroit Free Press",
+      "source": "The Detroit News",
       "caution": "Discovery candidate: open source and verify identity, date and claims before use."
     },
     {
@@ -1657,6 +1669,16 @@
       "source": "Official website change monitor",
       "change_digest": "a521cf59b69a37ebec85a66ba8a3e0fbc183db6a371f54196f50c0850edc8be6",
       "caution": "A change was detected since the previous scan. Open the page to confirm the change; no factual profile or ranking has been updated."
+    },
+    {
+      "company": "VelocityEHS / Humantech",
+      "title": "Glenn Trout - Co-founder & Former CEO, VelocityEHS - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xTmFIdFRkZlpGQWl2aDNmaWliUm9TYnNXRzJSWlVSWVp2RWd6NWFsMjF2MVRHbEdwNGE2ZVBHSW1uZ25KTnc?oc=5",
+      "date": "2026-10-22",
+      "factor": "Management",
+      "reviewed": false,
+      "source": "yespress.io",
+      "caution": "Discovery candidate: open source and verify identity, date and claims before use."
     },
     {
       "company": "Inseer",
@@ -3633,7 +3655,7 @@
       "company": "Kinetic Reflex",
       "url": "https://news.google.com/rss/search?q=%22Kinetic%22+%28Reflex+OR+%22workers+compensation%22+OR+insurance%29+when%3A1y&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "kind": "news"
     },
     {
@@ -3647,14 +3669,14 @@
       "company": "VelocityEHS / Humantech",
       "url": "https://news.google.com/rss/search?q=%22VelocityEHS%22+when%3A1y&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "kind": "news"
     },
     {
       "company": "dorsaVi / ViSafe",
       "url": "https://news.google.com/rss/search?q=%22dorsaVi%22+when%3A1y&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 11,
+      "count": 10,
       "kind": "news"
     },
     {
@@ -3737,7 +3759,7 @@
       "status": "ok",
       "digest": "34047cd06798840a2405ceed14df95f25a29606c6ac760c27a6fe8e14d3b64d1",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3745,10 +3767,10 @@
       "kind": "official",
       "url": "https://www.soter.com/sotercoach",
       "status": "ok",
-      "digest": "56ba29cfa1f18c81d1204cbf72193cde6f690d94d052141148b6fdefa07f4804",
+      "digest": "03f4ed8d2f7523e42acded73d1240768c0556f863b80d8b45bb00150228f1107",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
-      "count": 0
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
+      "count": 1
     },
     {
       "company": "Soter / SoterCoach",
@@ -3757,7 +3779,7 @@
       "status": "ok",
       "digest": "cae9c072617e596db5be0019db69455be145e2f9acee4d1d131d3508bdd791cc",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3767,7 +3789,7 @@
       "status": "ok",
       "digest": "b88ec373ac5aebd81bbd4ec45c12bc642d46052a2ab8ed72b76b49eb1db3cc26",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3777,7 +3799,7 @@
       "status": "ok",
       "digest": "5ac154d8743e5e778a328ba18fcfd8fae19e309adba74f1d7e122277cec9bb38",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3787,7 +3809,7 @@
       "status": "ok",
       "digest": "89faab724532c6f7444efce2910ba972785337d488e6c4c63a56eadb64ab8e3d",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3797,7 +3819,7 @@
       "status": "ok",
       "digest": "02b0a146c775316bdd3199498a5e50211204804e496f51966cd7f3c585bbeeab",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3807,7 +3829,7 @@
       "status": "ok",
       "digest": "83e414fe5fd47e4b9c58f77f598b14d7e1cfa64ae35a1aff22440ed480583cc6",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3817,7 +3839,7 @@
       "status": "ok",
       "digest": "4bb97c32c6afeada3efb88d8d897bf1c6e17ba3ed827c134de62f2912114cf3b",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3827,7 +3849,7 @@
       "status": "ok",
       "digest": "be5f00bf602d08718bfb0d99cd1ff76df88840a511f7a763f64cea5ec48c7923",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3837,7 +3859,7 @@
       "status": "ok",
       "digest": "8a45b3af04cb618ddcc26ae49941c0fa7285a61a7e433654c2e7d3fde40751eb",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3847,7 +3869,7 @@
       "status": "ok",
       "digest": "4fba285ecfb82c3cec5718edbb2cc5f41ade61a0ea0eed55855a5bec94083cf3",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3857,7 +3879,7 @@
       "status": "ok",
       "digest": "015ea710b99ff1618dc2f7b1f5e61ac7784bc385de708d9cd5d909d9ae74ff33",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3867,7 +3889,7 @@
       "status": "ok",
       "digest": "c82f334829635502f42642d2f619d2d7c1937e189ba6d4e2dacadeacdb997521",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3875,7 +3897,7 @@
       "kind": "official",
       "url": "https://dorsavi.com/resources/",
       "status": "error",
-      "error": "ValueError",
+      "error": "HTTPError",
       "digest": "ebe5d1902aa2b937f413e095c85079cadc57ebe5415433ba877380c188fad9a4"
     },
     {
@@ -3883,7 +3905,7 @@
       "kind": "official",
       "url": "https://dorsavi.com/",
       "status": "error",
-      "error": "ValueError",
+      "error": "HTTPError",
       "digest": null
     },
     {
@@ -3891,7 +3913,7 @@
       "kind": "official",
       "url": "https://dorsavi.com/healthcare/",
       "status": "error",
-      "error": "ValueError",
+      "error": "HTTPError",
       "digest": null
     },
     {
@@ -3901,7 +3923,7 @@
       "status": "ok",
       "digest": "abaf34638a9c3bb5e2768fc05270c334a6c3f5b94e06c1344f603cf5322be0ce",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3911,7 +3933,7 @@
       "status": "ok",
       "digest": "c7d5f4ce4a9f35c084519e5d5238f8121689296e9890d5c9b7d223fac1d2bccf",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3921,7 +3943,7 @@
       "status": "ok",
       "digest": "51543ee519e77856b8a50cc633fc1736bd4153d3dd45ac8fa55a9444441eef81",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3931,7 +3953,7 @@
       "status": "ok",
       "digest": "ae5404dcd65775ca062dbfceae745f8886d709a67753b452fd587509fcc89f12",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3941,7 +3963,7 @@
       "status": "ok",
       "digest": "e3a67f3869eb37febe149145ca5b33762658840ff7d16ba2a7d90ec6619b93bb",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3951,7 +3973,7 @@
       "status": "ok",
       "digest": "10737056a042e0dbfde863526f7eda5d0fb1c6f77f2eb08c71e9cd9c64b17455",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3961,7 +3983,7 @@
       "status": "ok",
       "digest": "8f1cbd7bf42219c3a6be54a59edb33c043bd3ef14dcdc8c4d2be8a3c1733ba35",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3971,7 +3993,7 @@
       "status": "ok",
       "digest": "e7b73a121baa212284d6f1c1bd46ce4e2a239d485a61ddb811a341e0913550e9",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3981,7 +4003,7 @@
       "status": "ok",
       "digest": "c7aa684effc273c4b127556b6903a7f86ee2cb1104076b90ed05f2fc5dd65ff3",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -3991,7 +4013,7 @@
       "status": "ok",
       "digest": "2f31def603ab18f86ccd4609afb4a7fd578db933702fec43cc75b04f6702a2cb",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -4001,7 +4023,7 @@
       "status": "ok",
       "digest": "886144423d904520da2ba062d41eca88335ed21e24f313a02458dfa5e3c5be24",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -4011,7 +4033,7 @@
       "status": "ok",
       "digest": "c372ec4b91fb83fcb503505cbd69193404499c8aad2b27c61303fc54cbf4ced1",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -4021,7 +4043,7 @@
       "status": "ok",
       "digest": "b96ee9dba36cc4672f81a0bd5556963c0181dd1281d47b3039b0528542feedf9",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -4031,7 +4053,7 @@
       "status": "ok",
       "digest": "d45beca35593864d33d0d45f4ac3ec5de8a7e7f2e168d2be4c3b5100c49cbbd8",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -4041,7 +4063,7 @@
       "status": "ok",
       "digest": "fc0af98e935529c020d05250ecf51af16fd33b8253558070983099d850f0d91d",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -4051,7 +4073,7 @@
       "status": "ok",
       "digest": "9b57f3f80c6f34eae41ca06f3be6c9dd5f160b1494f436e0fb7414fa040c4319",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     },
     {
@@ -4061,7 +4083,7 @@
       "status": "ok",
       "digest": "d87a17459ae1f9c73f6b9c87b3581c038accb3f7294ffad4211a8072aea94bc0",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-14T03:00:32.121354+00:00",
+      "checked_at": "2026-12-15T09:15:28.336530+00:00",
       "count": 0
     }
   ]

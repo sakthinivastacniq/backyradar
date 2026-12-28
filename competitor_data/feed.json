@@ -1,9 +1,21 @@
 {
-  "last_attempt": "2026-12-27T17:40:21.498218+00:00",
+  "last_attempt": "2026-12-28T04:06:43.598063+00:00",
   "last_success": null,
   "successful_sources": 48,
   "total_sources": 51,
   "items": [
+    {
+      "company": "StrongArm SafeWork",
+      "title": "Official page content changed: Stay informed, stay strong.",
+      "url": "https://strongarmtech.com/blog/",
+      "date": "2026-12-28",
+      "date_type": "Observed change, not publication date",
+      "factor": "Technology",
+      "reviewed": false,
+      "source": "Official website change monitor",
+      "change_digest": "92773ca1bacdea01dfff03bb492f1d4c00f0cb59b0392373aa69a66fb5cadb4b",
+      "caution": "A change was detected since the previous scan. Open the page to confirm the change; no factual profile or ranking has been updated."
+    },
     {
       "company": "StrongArm SafeWork",
       "title": "Official page content changed: Stay informed, stay strong.",
@@ -121,6 +133,16 @@
       "source": "Official website change monitor",
       "change_digest": "ffe85ca5f926c54e4d780a57f87394c495cb19afb1de79c6de179f16fae9c56b",
       "caution": "A change was detected since the previous scan. Open the page to confirm the change; no factual profile or ranking has been updated."
+    },
+    {
+      "company": "dorsaVi / ViSafe",
+      "title": "Dorsavi Ltd (ASX:DVL) - Shares, Dividends & News - www.intelligentinvestor.com.au",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pR0YxRGFERDY3a2FtZzhua1VRdGtIMkZZR1dhLW1PZTZoZnZ3RnZ0cXZoaEE0dC02Y3lJUlhIVjZzY05LVVhpUkZwMkI4QjRDUTdYMFdQcDVUNjU1cjJaSGpQei1IZ0NMdFoxd0g1MXVvczA?oc=5",
+      "date": "2026-12-24",
+      "factor": "Market update",
+      "reviewed": false,
+      "source": "www.intelligentinvestor.com.au",
+      "caution": "Discovery candidate: open source and verify identity, date and claims before use."
     },
     {
       "company": "StrongArm SafeWork",
@@ -3913,6 +3935,16 @@
       "caution": "Discovery candidate: open source and verify identity, date and claims before use."
     },
     {
+      "company": "German Bionic",
+      "title": "German Bionic Presents the Exia Robotic Exoskeleton at CES 2026 - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcWJuY0FxQ3lJRFJBUFZGaUZ1TWxSLU1PV2F6OUxjTlJ6SFJRYnN2bkJ5QzJidS1EelUyRnNUQ1pQMGozckZ2WXA2ZjlnblkxTGsybUN6cTNsMFV3STYxcDBtSG1hbGZicVFzclFZRjZZV1NnSElJSURReWZhYUdndGZCYml2a094c2NYUUFQTFVpRktoQUdLeUhaVUVVeVVFeUg0?oc=5",
+      "date": "2026-01-03",
+      "factor": "Technology",
+      "reviewed": false,
+      "source": "AI Insider",
+      "caution": "Discovery candidate: open source and verify identity, date and claims before use."
+    },
+    {
       "company": "Kinetic Reflex",
       "title": "\"Kinetic sanctions\": Ukraine's weapon against Russia's shadow fleet has shipowners running, says expert - Euromaidan Press",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS25ocTFSS09CTk9KNldQUFVlMm1HdnV5VXBubDdwOXF0b3RRX05KM0MtTEo4SGw0QldoTVlzOUJCenlxQVVRN1RibmRrNGpWa3NpZXpDRHlCX1lZRzRHaXMwOFRNRjV6Ri1kTmIxRE9pdlZDT2t1WVQ2OS13Q081bkphT1dCUHR0RHk3YVdmNV9HTXZhazl4RG5ZQk1aeWFMNzVibWI2OWo2MHY0c2h6NmlvYTBMOFZKMFd2WGdBNXkxMjhZaS1VaWdDN2VuaEtxdldB?oc=5",
@@ -4210,7 +4242,7 @@
       "company": "dorsaVi / ViSafe",
       "url": "https://news.google.com/rss/search?q=%22dorsaVi%22+when%3A1y&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "kind": "news"
     },
     {
@@ -4267,9 +4299,9 @@
       "kind": "official",
       "url": "https://strongarmtech.com/blog/",
       "status": "ok",
-      "digest": "27b46362c3ea4b5b076482124306886ffdf01e25790b610fd06964e010d201fe",
+      "digest": "92773ca1bacdea01dfff03bb492f1d4c00f0cb59b0392373aa69a66fb5cadb4b",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 1
     },
     {
@@ -4279,7 +4311,7 @@
       "status": "ok",
       "digest": "46919384f71c1e53fb69739aee603a5544c5a5cc5a60a7f97db0b99c4d727a51",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4289,7 +4321,7 @@
       "status": "ok",
       "digest": "9ab3775446f2d337a9af45ae6a7402f4dec924f61e9fb47dd8f9acee4f3ec37b",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4299,7 +4331,7 @@
       "status": "ok",
       "digest": "aea22569d7b938018ac6165c6327dcc8d5cab7cd328ccf2cbcfdaad7c652713e",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4309,7 +4341,7 @@
       "status": "ok",
       "digest": "03f4ed8d2f7523e42acded73d1240768c0556f863b80d8b45bb00150228f1107",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4319,7 +4351,7 @@
       "status": "ok",
       "digest": "0df5c657a62413bc180b96da407ca1041d356a947951f398507818a18db60502",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4329,7 +4361,7 @@
       "status": "ok",
       "digest": "b88ec373ac5aebd81bbd4ec45c12bc642d46052a2ab8ed72b76b49eb1db3cc26",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4339,7 +4371,7 @@
       "status": "ok",
       "digest": "5ac154d8743e5e778a328ba18fcfd8fae19e309adba74f1d7e122277cec9bb38",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4349,7 +4381,7 @@
       "status": "ok",
       "digest": "89faab724532c6f7444efce2910ba972785337d488e6c4c63a56eadb64ab8e3d",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4359,7 +4391,7 @@
       "status": "ok",
       "digest": "02b0a146c775316bdd3199498a5e50211204804e496f51966cd7f3c585bbeeab",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4369,7 +4401,7 @@
       "status": "ok",
       "digest": "0700b7de303a4eafc0b10ee9778585f78f29c872f0a6f038e750bf7a6c3bcba6",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4379,7 +4411,7 @@
       "status": "ok",
       "digest": "4bb97c32c6afeada3efb88d8d897bf1c6e17ba3ed827c134de62f2912114cf3b",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4389,7 +4421,7 @@
       "status": "ok",
       "digest": "be5f00bf602d08718bfb0d99cd1ff76df88840a511f7a763f64cea5ec48c7923",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4399,7 +4431,7 @@
       "status": "ok",
       "digest": "8a45b3af04cb618ddcc26ae49941c0fa7285a61a7e433654c2e7d3fde40751eb",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4409,7 +4441,7 @@
       "status": "ok",
       "digest": "4fba285ecfb82c3cec5718edbb2cc5f41ade61a0ea0eed55855a5bec94083cf3",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4419,7 +4451,7 @@
       "status": "ok",
       "digest": "015ea710b99ff1618dc2f7b1f5e61ac7784bc385de708d9cd5d909d9ae74ff33",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4429,7 +4461,7 @@
       "status": "ok",
       "digest": "3f8b441d3f1cf5bf5bdf03284c1eef2946834917715be7c456e38c0fd0c93a06",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4463,7 +4495,7 @@
       "status": "ok",
       "digest": "abaf34638a9c3bb5e2768fc05270c334a6c3f5b94e06c1344f603cf5322be0ce",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4473,7 +4505,7 @@
       "status": "ok",
       "digest": "c7d5f4ce4a9f35c084519e5d5238f8121689296e9890d5c9b7d223fac1d2bccf",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4483,7 +4515,7 @@
       "status": "ok",
       "digest": "51543ee519e77856b8a50cc633fc1736bd4153d3dd45ac8fa55a9444441eef81",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4493,7 +4525,7 @@
       "status": "ok",
       "digest": "f23f1705bd708433c1075f36dd14fd3f77b040b5e5f2ac876dd6ff360ea8771e",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4503,7 +4535,7 @@
       "status": "ok",
       "digest": "e3a67f3869eb37febe149145ca5b33762658840ff7d16ba2a7d90ec6619b93bb",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4513,7 +4545,7 @@
       "status": "ok",
       "digest": "821cbb46f7eb9fb904344f9f292836b882e782bcaee78448ab139838914c8c70",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4523,7 +4555,7 @@
       "status": "ok",
       "digest": "8f1cbd7bf42219c3a6be54a59edb33c043bd3ef14dcdc8c4d2be8a3c1733ba35",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4533,7 +4565,7 @@
       "status": "ok",
       "digest": "e7b73a121baa212284d6f1c1bd46ce4e2a239d485a61ddb811a341e0913550e9",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4543,7 +4575,7 @@
       "status": "ok",
       "digest": "c7aa684effc273c4b127556b6903a7f86ee2cb1104076b90ed05f2fc5dd65ff3",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4553,7 +4585,7 @@
       "status": "ok",
       "digest": "2f31def603ab18f86ccd4609afb4a7fd578db933702fec43cc75b04f6702a2cb",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4563,7 +4595,7 @@
       "status": "ok",
       "digest": "886144423d904520da2ba062d41eca88335ed21e24f313a02458dfa5e3c5be24",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4573,7 +4605,7 @@
       "status": "ok",
       "digest": "a9c4223daa489df377291ad507be247fa1e34fbc5017c031972e80bd38b63713",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4583,7 +4615,7 @@
       "status": "ok",
       "digest": "b0078da11832c20ed0510f14f28df4ee4476cfcb5d6c677f7f4224e8ba023694",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4593,7 +4625,7 @@
       "status": "ok",
       "digest": "8e8fe7624d0d163565376ae893dfe38af8cba8d53cc9d6c41302e561011119ed",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4603,7 +4635,7 @@
       "status": "ok",
       "digest": "fc0af98e935529c020d05250ecf51af16fd33b8253558070983099d850f0d91d",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4613,7 +4645,7 @@
       "status": "ok",
       "digest": "9b57f3f80c6f34eae41ca06f3be6c9dd5f160b1494f436e0fb7414fa040c4319",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     },
     {
@@ -4623,7 +4655,7 @@
       "status": "ok",
       "digest": "d87a17459ae1f9c73f6b9c87b3581c038accb3f7294ffad4211a8072aea94bc0",
       "fingerprint_type": "content_v2",
-      "checked_at": "2026-12-27T17:40:21.498218+00:00",
+      "checked_at": "2026-12-28T04:06:43.598063+00:00",
       "count": 0
     }
   ]
